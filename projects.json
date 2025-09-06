@@ -1,0 +1,12 @@
+{
+  "1": {
+    "title": "3D Character Model",
+    "description": "A detailed character model created in Blender with custom textures and rigging. This project showcases my skills in 3D modeling, texturing, and character design.",
+    "images": ["1/1_1.jpg", "1/1_2.jpg", "1/1_3.jpg"]
+  },
+  "2": {
+    "title": "Environment Design",
+    "description": "A fantasy forest environment with custom lighting and atmospheric effects. This project demonstrates my abilities in environment modeling and scene composition.",
+    "images": ["2/2_1.jpg", "2/2_2.jpg", "2/2_3.jpg"]
+  }
+}
